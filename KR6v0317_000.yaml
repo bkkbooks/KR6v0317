@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0317/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 南傳大般湼槃經
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0018.xml
+    old_id: B07n0018
+hash: sha256:c0d210708cdc0a47a7c5c1d3218b21dc87c41f19f510af11135fbcbe297e038d

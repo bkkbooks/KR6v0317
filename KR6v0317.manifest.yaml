@@ -1,0 +1,96 @@
+canonical_identifier: bkk:krp/KR6v0317/v1
+canonical_location: https://kanripo.org/bkk/KR6v0317/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 南傳大般湼槃經
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0018.xml
+    old_id: B07n0018
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0317_000.yaml, hash: 'sha256:c0d210708cdc0a47a7c5c1d3218b21dc87c41f19f510af11135fbcbe297e038d'}
+  - {seq: 1, filename: KR6v0317_001.yaml, hash: 'sha256:27d2088e5e698aa627c87ae04ac5fb63fa11d7a3736a1f386fd515c0e721b5ec'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0317_001.markers.yaml, hash: 'sha256:34f167880a26a7ce83355ecc7cc5194857a8f139e3440f9bc6891732f30522b4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 26927
+  label: 南傳大般湼槃經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 第一章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-2
+    span:
+    - body
+    - 4853
+    - 4853
+  label: 第二章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-3
+    span:
+    - body
+    - 7986
+    - 7986
+  label: 第三章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-4
+    span:
+    - body
+    - 12730
+    - 12730
+  label: 第四章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-5
+    span:
+    - body
+    - 17200
+    - 17200
+  label: 第五章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0317_B_001-mulu-6
+    span:
+    - body
+    - 22200
+    - 22200
+  label: 第六章
+  type: mulu
+  level: 1
+hash: sha256:8cd8c95cb4af50fd52907a6f5a8f2f4e98a443ac7f1687cff0f9362733f145b1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: B
