@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0317/v1
 canonical_location: https://kanripo.org/bkk/KR6v0317/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 南傳大般湼槃經
   source:
@@ -14,10 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0317_000.yaml, hash: 'sha256:c0d210708cdc0a47a7c5c1d3218b21dc87c41f19f510af11135fbcbe297e038d'}
-  - {seq: 1, filename: KR6v0317_001.yaml, hash: 'sha256:1673d8e625c6e1a5b9cde32c59f980b4a4e86498904e10a9994128497916d252'}
+  - {seq: 1, filename: KR6v0317_001.yaml, hash: 'sha256:496d0583a715d886fc4bc56a16cd5c41ca9f73521ba9c6e4da229275212c3393'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0317_000.markers.yaml, hash: 'sha256:4779392883899f3bedb5f053351f15e1ea27da0e3a80b25da428a02e9903590f'}
-  - {seq: 1, role: markers, filename: assets/KR6v0317_001.markers.yaml, hash: 'sha256:55051376823904249b53cc2b099a0afd6b315e944bce3074def72d6a0944f931'}
+  - {seq: 1, role: markers, filename: assets/KR6v0317_001.markers.yaml, hash: 'sha256:78fe83e75be17b4faeb9d993e2be983050618bfbf176fef79a57daf4bcb2c660'}
 table_of_contents:
 - ref:
     seq: 1
@@ -89,6 +89,9 @@ table_of_contents:
   label: 第六章
   type: mulu
   level: 1
-hash: sha256:7d5e03b306a1d7cd616a123f28a66fc33cbc99a283d92c93476eab45fbcec722
+hash: sha256:eccf04f262622c119308d4d892589c73d49e62491441c00f382eb7d5a269cd5d
 editions:
 - short: B
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
